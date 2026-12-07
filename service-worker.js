@@ -1,4 +1,4 @@
-const CACHE_NAME = "noorodict-v9";
+const CACHE_NAME = "noorodict-v10";
 const APP_SHELL = "./index-pwa.html";
 
 const FILES_TO_CACHE = [
